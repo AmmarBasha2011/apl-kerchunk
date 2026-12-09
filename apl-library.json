@@ -1,20 +1,20 @@
 {
-  "name": "kerchunk",
-  "package": "kerchunk",
-  "version": "1.0.0",
-  "title": "مكتبة kerchunk — مكتبة kerchunk للغة APL للغة APL",
-  "description": "مكتبة kerchunk للغة APL. كلمات عربية للغة APL تلف حزمة kerchunk.",
-  "entry": "kerchunk_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "kerchunk"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "kerchunk"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-kerchunk"
+ "name": "kerchunk",
+ "package": "kerchunk",
+ "version": "1.0.0",
+ "title": "مكتبة kerchunk للغة APL",
+ "description": "مكتبة kerchunk للغة APL. كلمات عربية للغة APL تلف حزمة kerchunk.",
+ "entry": "kerchunk_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "kerchunk"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "kerchunk"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-kerchunk"
 }
