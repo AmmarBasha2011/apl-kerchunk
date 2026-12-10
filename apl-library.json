@@ -3,7 +3,7 @@
  "package": "kerchunk",
  "version": "1.0.0",
  "title": "مكتبة kerchunk للغة APL",
- "description": "مكتبة kerchunk للغة APL. كلمات عربية للغة APL تلف حزمة kerchunk.",
+ "description": "فهرسة الملفات العلمية كمراجع سريعة بأسماء عربية: تحويل TIFF إلى zarr والمتغيّرات.",
  "entry": "kerchunk_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
